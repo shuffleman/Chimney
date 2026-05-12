@@ -1,0 +1,18 @@
+# Chimney Relay Configuration
+
+[relay]
+listen_addr = "0.0.0.0:443"
+
+[origin]
+default = "example.com:443"
+
+[origin.sni_map]
+# Map SNI hostnames to different origin servers
+# "special.example.com" = "special-backend.example.com:443"
+
+[auth]
+shared_key = "change-me-to-a-strong-random-key"
+replay_window = "30s"
+
+[mimicry]
+browser_profile = "chrome"
