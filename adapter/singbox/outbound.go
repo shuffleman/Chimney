@@ -8,8 +8,8 @@ import (
 	"net"
 	"sync"
 
-	"github.com/chimney-project/chimney/internal/client"
-	"github.com/chimney-project/chimney/internal/config"
+	"github.com/shuffleman/Chimney/internal/client"
+	"github.com/shuffleman/Chimney/internal/config"
 )
 
 // Outbound implements the sing-box V2Ray client transport interface for Chimney.

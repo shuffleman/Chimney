@@ -13,9 +13,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/chimney-project/chimney/internal/auth"
-	"github.com/chimney-project/chimney/internal/config"
-	"github.com/chimney-project/chimney/internal/transport"
+	"github.com/shuffleman/Chimney/internal/auth"
+	"github.com/shuffleman/Chimney/internal/config"
+	"github.com/shuffleman/Chimney/internal/transport"
 )
 
 func generateTestCert(t *testing.T) tls.Certificate {

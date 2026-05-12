@@ -12,7 +12,7 @@ Chimney is a **Behaviorally Indistinguishable Session-Parasitic Transport** syst
 
 Chimney 是**行为不可区分的会话寄生式隐匿传输系统**。通过在客户端和真实源站之间充当透传中继，寄生真实 TLS 会话。中继不终止 TLS，而是转发原始字节，检查首个 TLS Application Data 记录中的 AuthFrame，认证成功进入隐匿传输模式，失败则继续作为普通 HTTPS 中继。
 
-**Module path / 模块路径**: `github.com/chimney-project/chimney`
+**Module path / 模块路径**: `github.com/shuffleman/Chimney`
 **Language / 语言**: Go 1.25.4
 **Platforms / 平台**: Linux + Windows (equal priority / 同等优先级)
 
@@ -348,7 +348,7 @@ func (t *TimingModel) BurstInterval() time.Duration
 ```
 chimney/
 ├── main.go                         # Stub placeholder / 占位入口
-├── go.mod                          # Module: github.com/chimney-project/chimney
+├── go.mod                          # Module: github.com/shuffleman/Chimney
 ├── CLAUDE.md                       # Project instructions (this file is read by AI)
 ├── ChimneyDevPlan.md               # Full implementation plan / 完整实现计划
 │

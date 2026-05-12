@@ -7,7 +7,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/chimney-project/chimney/internal/config"
+	"github.com/shuffleman/Chimney/internal/config"
 )
 
 func main() {

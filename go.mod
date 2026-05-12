@@ -1,4 +1,4 @@
-module github.com/chimney-project/chimney
+module github.com/shuffleman/Chimney
 
 go 1.25.4
 

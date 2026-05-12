@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"net"
 
-	"github.com/chimney-project/chimney/internal/client"
-	"github.com/chimney-project/chimney/internal/config"
+	"github.com/shuffleman/Chimney/internal/client"
+	"github.com/shuffleman/Chimney/internal/config"
 )
 
 // Dial establishes a covert tunnel connection through the Chimney relay.

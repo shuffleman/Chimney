@@ -9,11 +9,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/chimney-project/chimney/internal/auth"
-	"github.com/chimney-project/chimney/internal/config"
-	"github.com/chimney-project/chimney/internal/mimicry"
-	"github.com/chimney-project/chimney/internal/tlsparse"
-	"github.com/chimney-project/chimney/internal/transport"
+	"github.com/shuffleman/Chimney/internal/auth"
+	"github.com/shuffleman/Chimney/internal/config"
+	"github.com/shuffleman/Chimney/internal/mimicry"
+	"github.com/shuffleman/Chimney/internal/tlsparse"
+	"github.com/shuffleman/Chimney/internal/transport"
 )
 
 type Relay struct {

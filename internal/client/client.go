@@ -11,9 +11,9 @@ import (
 	"time"
 
 	utls "github.com/refraction-networking/utls"
-	"github.com/chimney-project/chimney/internal/auth"
-	"github.com/chimney-project/chimney/internal/config"
-	"github.com/chimney-project/chimney/internal/transport"
+	"github.com/shuffleman/Chimney/internal/auth"
+	"github.com/shuffleman/Chimney/internal/config"
+	"github.com/shuffleman/Chimney/internal/transport"
 )
 
 // Client represents a Chimney client that connects to a relay,

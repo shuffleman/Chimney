@@ -9,8 +9,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/chimney-project/chimney/internal/config"
-	"github.com/chimney-project/chimney/internal/relay"
+	"github.com/shuffleman/Chimney/internal/config"
+	"github.com/shuffleman/Chimney/internal/relay"
 )
 
 // Inbound implements the sing-box V2Ray server transport interface for Chimney.
